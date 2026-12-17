@@ -1,0 +1,16 @@
+{
+  "hi": {
+    "n_reference_sentences": 6,
+    "backend": "glossary",
+    "BLEU": 6.0,
+    "chrF": 37.91,
+    "entity_survival_%": 100.0
+  },
+  "mr": {
+    "n_reference_sentences": 6,
+    "backend": "glossary",
+    "BLEU": 3.92,
+    "chrF": 43.09,
+    "entity_survival_%": 100.0
+  }
+}

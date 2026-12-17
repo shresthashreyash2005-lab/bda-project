@@ -1,0 +1,20 @@
+department,avg_words,avg_entities,sentences
+Agriculture,25.01,0.36,186
+Consumer Affairs,31.14,0.67,51
+Cooperation,32.4,0.19,43
+Education,23.74,0.69,103
+Finance,11.5,0.75,4
+Fisheries and Animal Husbandry,30.65,0.51,57
+Food Processing,29.62,0.0,8
+Health,27.23,0.58,177
+Housing and Urban Affairs,27.24,0.4,25
+Jal Shakti,28.1,0.37,132
+Labour and Employment,27.11,0.57,88
+Minority Affairs,35.57,0.14,7
+Panchayati Raj,31.52,0.65,23
+Rural Development,24.88,0.74,96
+Skill Development,24.61,0.73,74
+Social Justice,22.91,0.38,188
+Social Welfare,11.67,0.67,3
+Tribal Affairs,28.06,0.41,34
+Women and Child Development,20.75,0.33,24

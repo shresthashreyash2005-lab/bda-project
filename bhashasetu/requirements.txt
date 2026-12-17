@@ -1,0 +1,13 @@
+pandas
+scikit-learn
+sacrebleu
+streamlit
+requests
+beautifulsoup4
+pdfplumber
+pyspark          # optional: pipeline falls back to pandas if Spark/Java is missing
+# --- only for real neural translation (not needed for the offline demo) ---
+# torch
+# transformers
+# sentencepiece
+# IndicTransToolkit   # only for the IndicTrans2 backend
